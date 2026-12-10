@@ -3,17 +3,13 @@
 declare(strict_types=1);
 
 $root = dirname(__DIR__);
-$publicHtmlFiles = [
-    'index.html',
-    'services/index.html',
-    'projects/index.html',
-    'case-studies/index.html',
-    'solutions/index.html',
-    'start-a-project/index.html',
-    'hire-me/index.html',
-    'web-developer-nigeria/index.html',
-    'pricing.html',
-];
+$publicHtmlFiles = array_merge(
+    ['index.html', 'work/index.html', 'services/index.html', 'pricing.html', 'about/index.html', 'insights/index.html', 'contact/index.html', 'web-developer-nigeria/index.html'],
+    array_map(static fn (string $path): string => ltrim(str_replace($root, '', $path), '/'), glob($root.'/work/*/index.html') ?: []),
+    array_map(static fn (string $path): string => ltrim(str_replace($root, '', $path), '/'), glob($root.'/services/*/index.html') ?: []),
+    array_map(static fn (string $path): string => ltrim(str_replace($root, '', $path), '/'), glob($root.'/insights/*/index.html') ?: [])
+);
+$publicHtmlFiles = array_values(array_unique($publicHtmlFiles));
 
 function read_dom(string $path): DOMDocument
 {

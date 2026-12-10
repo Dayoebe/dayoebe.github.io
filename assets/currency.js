@@ -185,16 +185,6 @@
   async function currencyForCountry(countryCode) {
     const country = normalizeCurrency(countryCode);
     if (!country) return '';
-
-    try {
-      const data = await fetchJson(COUNTRY_ENDPOINT(country));
-      const countryData = Array.isArray(data) ? data[0] : data;
-      const currencies = countryData && countryData.currencies ? Object.keys(countryData.currencies) : [];
-      if (currencies.length > 0) return normalizeCurrency(currencies[0]);
-    } catch (error) {
-      // Fall back to the compact local map below.
-    }
-
     return fallbackCurrencyForCountry(country);
   }
 

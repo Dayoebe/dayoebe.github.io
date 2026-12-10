@@ -6,31 +6,35 @@
     <loc>https://dayoebe.github.io/</loc>
     <image:image>
       <image:loc>https://dayoebe.github.io/social-preview.jpg</image:loc>
-      <image:title>Oyetoke Adedayo Ebenezer, Laravel web developer for websites and web applications</image:title>
+      <image:title>Oyetoke Adedayo Ebenezer — Laravel and PHP engineer</image:title>
     </image:image>
     <image:image>
       <image:loc>https://dayoebe.github.io/photo.jpg</image:loc>
       <image:title>Portrait of Oyetoke Adedayo Ebenezer</image:title>
     </image:image>
     <image:image>
-      <image:loc>https://dayoebe.github.io/files/glow.png</image:loc>
-      <image:title>Preview of Glow 99.1 FM website</image:title>
+      <image:loc>https://dayoebe.github.io/files/watersprings-platform.webp</image:loc>
+      <image:title>Watersprings school management platform</image:title>
     </image:image>
     <image:image>
-      <image:loc>https://dayoebe.github.io/files/glowhealth.png</image:loc>
-      <image:title>Glow Health Outreach Initiative website showing its community healthcare mission</image:title>
+      <image:loc>https://dayoebe.github.io/files/glow.webp</image:loc>
+      <image:title>Glow FM 99.1 media platform</image:title>
     </image:image>
     <image:image>
-      <image:loc>https://dayoebe.github.io/files/elite.png</image:loc>
-      <image:title>Preview of Elites International College website</image:title>
+      <image:loc>https://dayoebe.github.io/files/glowhealth.webp</image:loc>
+      <image:title>Glow Health Outreach Initiative platform</image:title>
     </image:image>
     <image:image>
-      <image:loc>https://dayoebe.github.io/files/ikere.png</image:loc>
-      <image:title>Preview of Ikere Microfinance Bank website</image:title>
+      <image:loc>https://dayoebe.github.io/files/elite.webp</image:loc>
+      <image:title>Elites International College school platform</image:title>
     </image:image>
     <image:image>
-      <image:loc>https://dayoebe.github.io/files/bootkode.png</image:loc>
-      <image:title>BootKode project-based learning platform screenshot</image:title>
+      <image:loc>https://dayoebe.github.io/files/ikere.webp</image:loc>
+      <image:title>Ikere Microfinance Bank website</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://dayoebe.github.io/files/bootkode.webp</image:loc>
+      <image:title>BootKode EdTech platform</image:title>
     </image:image>
     <image:image>
       <image:loc>https://dayoebe.github.io/files/mannarise-preview.svg</image:loc>
@@ -38,42 +42,70 @@
     </image:image>
   </url>
   <url>
-    <loc>https://dayoebe.github.io/services/</loc>
+    <loc>https://dayoebe.github.io/work/</loc>
     <image:image>
       <image:loc>https://dayoebe.github.io/social-preview.jpg</image:loc>
-      <image:title>Oyetoke Adedayo Ebenezer website development services</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://dayoebe.github.io/projects/</loc>
-    <image:image>
-      <image:loc>https://dayoebe.github.io/social-preview.jpg</image:loc>
-      <image:title>Oyetoke Adedayo Ebenezer software projects and source code</image:title>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://dayoebe.github.io/case-studies/</loc>
-    <image:image>
-      <image:loc>https://dayoebe.github.io/files/glow.png</image:loc>
-      <image:title>Glow 99.1 FM public media website</image:title>
+      <image:title>Oyetoke Adedayo Ebenezer — Laravel and PHP engineer</image:title>
     </image:image>
     <image:image>
-      <image:loc>https://dayoebe.github.io/files/elite.png</image:loc>
+      <image:loc>https://dayoebe.github.io/files/watersprings-platform.webp</image:loc>
+      <image:title>Watersprings International School public website and management platform</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://dayoebe.github.io/files/glow.webp</image:loc>
+      <image:title>Glow FM 99.1 digital broadcasting platform</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://dayoebe.github.io/files/glowhealth.webp</image:loc>
+      <image:title>Glow Health Outreach Initiative web platform</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://dayoebe.github.io/files/elite.webp</image:loc>
       <image:title>Elites International College website and school system</image:title>
     </image:image>
     <image:image>
-      <image:loc>https://dayoebe.github.io/files/glowhealth.png</image:loc>
-      <image:title>Glow Health community-health outreach platform</image:title>
+      <image:loc>https://dayoebe.github.io/files/bootkode.webp</image:loc>
+      <image:title>BootKode coding education platform</image:title>
     </image:image>
   </url>
   <url>
-    <loc>https://dayoebe.github.io/solutions/</loc>
+    <loc>https://dayoebe.github.io/services/</loc>
+    <image:image>
+      <image:loc>https://dayoebe.github.io/social-preview.jpg</image:loc>
+      <image:title>Oyetoke Adedayo Ebenezer — Laravel and PHP engineer</image:title>
+    </image:image>
   </url>
   <url>
-    <loc>https://dayoebe.github.io/start-a-project/</loc>
+    <loc>https://dayoebe.github.io/pricing.html</loc>
+    <image:image>
+      <image:loc>https://dayoebe.github.io/social-preview.jpg</image:loc>
+      <image:title>Website &amp; Laravel Project Pricing | Oyetoke Adedayo Ebenezer</image:title>
+    </image:image>
   </url>
   <url>
-    <loc>https://dayoebe.github.io/hire-me/</loc>
+    <loc>https://dayoebe.github.io/about/</loc>
+    <image:image>
+      <image:loc>https://dayoebe.github.io/social-preview.jpg</image:loc>
+      <image:title>Oyetoke Adedayo Ebenezer — Laravel and PHP engineer</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://dayoebe.github.io/photo.jpg</image:loc>
+      <image:title>Oyetoke Adedayo Ebenezer</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://dayoebe.github.io/insights/</loc>
+    <image:image>
+      <image:loc>https://dayoebe.github.io/social-preview.jpg</image:loc>
+      <image:title>Oyetoke Adedayo Ebenezer — Laravel and PHP engineer</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://dayoebe.github.io/contact/</loc>
+    <image:image>
+      <image:loc>https://dayoebe.github.io/social-preview.jpg</image:loc>
+      <image:title>Oyetoke Adedayo Ebenezer — Laravel and PHP engineer</image:title>
+    </image:image>
   </url>
   <url>
     <loc>https://dayoebe.github.io/web-developer-nigeria/</loc>
@@ -87,10 +119,132 @@
     </image:image>
   </url>
   <url>
-    <loc>https://dayoebe.github.io/pricing.html</loc>
+    <loc>https://dayoebe.github.io/work/bootkode/</loc>
     <image:image>
       <image:loc>https://dayoebe.github.io/social-preview.jpg</image:loc>
-      <image:title>Website development pricing by Oyetoke Adedayo Ebenezer</image:title>
+      <image:title>Oyetoke Adedayo Ebenezer — Laravel and PHP engineer</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://dayoebe.github.io/files/bootkode.webp</image:loc>
+      <image:title>BootKode coding education platform</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://dayoebe.github.io/work/elites-international-college/</loc>
+    <image:image>
+      <image:loc>https://dayoebe.github.io/social-preview.jpg</image:loc>
+      <image:title>Oyetoke Adedayo Ebenezer — Laravel and PHP engineer</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://dayoebe.github.io/files/elite.webp</image:loc>
+      <image:title>Elites International College website and school system</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://dayoebe.github.io/work/glow-fm/</loc>
+    <image:image>
+      <image:loc>https://dayoebe.github.io/social-preview.jpg</image:loc>
+      <image:title>Oyetoke Adedayo Ebenezer — Laravel and PHP engineer</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://dayoebe.github.io/files/glow.webp</image:loc>
+      <image:title>Glow FM 99.1 digital broadcasting platform</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://dayoebe.github.io/work/glow-health/</loc>
+    <image:image>
+      <image:loc>https://dayoebe.github.io/social-preview.jpg</image:loc>
+      <image:title>Oyetoke Adedayo Ebenezer — Laravel and PHP engineer</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://dayoebe.github.io/files/glowhealth.webp</image:loc>
+      <image:title>Glow Health Outreach Initiative web platform</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://dayoebe.github.io/work/ikere-microfinance-bank/</loc>
+    <image:image>
+      <image:loc>https://dayoebe.github.io/social-preview.jpg</image:loc>
+      <image:title>Ikere Microfinance Bank Case Study | Oyetoke Adedayo Ebenezer</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://dayoebe.github.io/files/ikere.webp</image:loc>
+      <image:title>Ikere Microfinance Bank website</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://dayoebe.github.io/work/watersprings-school-management/</loc>
+    <image:image>
+      <image:loc>https://dayoebe.github.io/social-preview.jpg</image:loc>
+      <image:title>Oyetoke Adedayo Ebenezer — Laravel and PHP engineer</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://dayoebe.github.io/files/watersprings-platform.webp</image:loc>
+      <image:title>Watersprings International School public website and management platform</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://dayoebe.github.io/services/api-integration/</loc>
+    <image:image>
+      <image:loc>https://dayoebe.github.io/social-preview.jpg</image:loc>
+      <image:title>Oyetoke Adedayo Ebenezer — Laravel and PHP engineer</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://dayoebe.github.io/services/custom-software-development/</loc>
+    <image:image>
+      <image:loc>https://dayoebe.github.io/social-preview.jpg</image:loc>
+      <image:title>Oyetoke Adedayo Ebenezer — Laravel and PHP engineer</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://dayoebe.github.io/services/laravel-development/</loc>
+    <image:image>
+      <image:loc>https://dayoebe.github.io/social-preview.jpg</image:loc>
+      <image:title>Oyetoke Adedayo Ebenezer — Laravel and PHP engineer</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://dayoebe.github.io/services/legacy-application-rescue/</loc>
+    <image:image>
+      <image:loc>https://dayoebe.github.io/social-preview.jpg</image:loc>
+      <image:title>Oyetoke Adedayo Ebenezer — Laravel and PHP engineer</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://dayoebe.github.io/services/saas-development/</loc>
+    <image:image>
+      <image:loc>https://dayoebe.github.io/social-preview.jpg</image:loc>
+      <image:title>Oyetoke Adedayo Ebenezer — Laravel and PHP engineer</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://dayoebe.github.io/services/software-agency-partnerships/</loc>
+    <image:image>
+      <image:loc>https://dayoebe.github.io/social-preview.jpg</image:loc>
+      <image:title>Oyetoke Adedayo Ebenezer — Laravel and PHP engineer</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://dayoebe.github.io/insights/building-reliable-school-management-systems/</loc>
+    <image:image>
+      <image:loc>https://dayoebe.github.io/social-preview.jpg</image:loc>
+      <image:title>Oyetoke Adedayo Ebenezer — Laravel and PHP engineer</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://dayoebe.github.io/insights/integrating-ai-into-existing-business-applications/</loc>
+    <image:image>
+      <image:loc>https://dayoebe.github.io/social-preview.jpg</image:loc>
+      <image:title>Oyetoke Adedayo Ebenezer — Laravel and PHP engineer</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://dayoebe.github.io/insights/modernising-legacy-laravel-applications/</loc>
+    <image:image>
+      <image:loc>https://dayoebe.github.io/social-preview.jpg</image:loc>
+      <image:title>Oyetoke Adedayo Ebenezer — Laravel and PHP engineer</image:title>
     </image:image>
   </url>
 </urlset>

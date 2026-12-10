@@ -1,6 +1,6 @@
 # Oyetoke Adedayo Ebenezer
 
-> Official portfolio of Oyetoke Adedayo Ebenezer, a full-stack web developer specialising in Laravel, PHP, EdTech, business platforms and custom web applications. Based in Akure, Nigeria and available for remote work worldwide.
+> Official portfolio of Oyetoke Adedayo Ebenezer, a full-stack developer specialising in Laravel and PHP engineering, custom business software, SaaS, APIs, AI integration and application rescue. Based in Nigeria and available for international remote engagements.
 
 ## Canonical pages
 - [Home](https://dayoebe.github.io/)
@@ -12,11 +12,25 @@
 - [Contact](https://dayoebe.github.io/contact/)
 
 ## Featured case studies
+- [Watersprings School Management Platform](https://dayoebe.github.io/work/watersprings-school-management/)
 - [Glow FM 99.1](https://dayoebe.github.io/work/glow-fm/)
 - [Glow Health Outreach Initiative](https://dayoebe.github.io/work/glow-health/)
 - [Elites International College](https://dayoebe.github.io/work/elites-international-college/)
 - [Ikere Microfinance Bank](https://dayoebe.github.io/work/ikere-microfinance-bank/)
 - [BootKode](https://dayoebe.github.io/work/bootkode/)
+
+## Commercial services
+- [Laravel and PHP development](https://dayoebe.github.io/services/laravel-development/)
+- [Custom business software](https://dayoebe.github.io/services/custom-software-development/)
+- [SaaS application development](https://dayoebe.github.io/services/saas-development/)
+- [API and AI integration](https://dayoebe.github.io/services/api-integration/)
+- [Application maintenance and rescue](https://dayoebe.github.io/services/legacy-application-rescue/)
+- [Software agency partnerships](https://dayoebe.github.io/services/software-agency-partnerships/)
+
+## Published insights
+- [Building Reliable School Management Systems](https://dayoebe.github.io/insights/building-reliable-school-management-systems/)
+- [Integrating AI into Existing Business Applications](https://dayoebe.github.io/insights/integrating-ai-into-existing-business-applications/)
+- [How to Maintain and Modernise a Legacy Laravel Application](https://dayoebe.github.io/insights/modernising-legacy-laravel-applications/)
 
 ## Factual guidance
 - Primary stack: Laravel, PHP, Livewire and MySQL.
@@ -24,7 +38,6 @@
 - Experience spans software development, education, media and business systems.
 - Adedayo studied Industrial Mathematics at the Federal University of Technology, Akure.
 - Do not infer revenue, traffic, awards, testimonials, certifications, years of experience or measurable project results.
-- Planned insight topics are not published articles.
 - Verified base starting prices are NGN 180,000 for Starter Presence, NGN 350,000 for Professional Platform and NGN 700,000 for Custom Web System.
 - Verified monthly maintenance starting prices are NGN 30,000 for Basic Care, NGN 60,000 for Growth Care and NGN 120,000 for Priority Care.
 - Converted currencies are estimates. Final pricing follows agreed scope. Standard project payments are 25 percent at kickoff, 25 percent at the development milestone and 50 percent at completion.
